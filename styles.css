@@ -1,0 +1,124 @@
+* { 
+    font-family: Arial, Helvetica, sans-serif
+      margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #f6f4f1;
+    /* margin: 60px auto; */
+     margin: 0;
+    padding: 0;
+
+}
+header{
+    background-color:#C9A227;
+
+}
+
+
+/*navbar*/
+.nav-bar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    max-height: 100%;
+    max-width: 100%;
+    /* margin: 30px 30px; */
+}
+.logo{
+    /* display: flex; */
+    align-items: center;
+}
+.logo img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    display: block;
+}
+.menu-bar a{
+    justify-content: space-between;
+    
+    /* align-items: ; */
+    text-decoration: none;
+    color: #000000;
+    font-size: 20px;
+    margin-left: 20px;
+        font-weight: bold;
+
+    
+}
+
+.nav-bar a:hover {
+  color: #e7e3e2;
+}
+/* Navigation */
+nav {
+    background-color: #C9A227;
+    padding: 20px;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links li {
+    position: relative;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+
+
+/* Dropdown parent */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+/* Dropdown menu */
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+
+    min-width: 200px;
+    background-color: #eabe2d;
+
+    list-style: none;
+    margin: 0;
+    padding: 10px 0;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    z-index: 1000;
+}
+
+/* Dropdown items */
+.dropdown-menu a {
+    display: block;
+    padding: 12px 16px;
+
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+}
+
+/* Hover effect */
+.dropdown-menu a:hover {
+    background-color: #A98216;
+    color: white;
+}
+
+/* Show dropdown on hover */
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
