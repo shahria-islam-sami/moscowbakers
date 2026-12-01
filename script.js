@@ -35,4 +35,4 @@ function changeSlide(direction) {
 // Automatic image changing
 setInterval(function() {
     changeSlide(1);
-}, 5000);
+}, 6000);
