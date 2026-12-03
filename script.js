@@ -36,3 +36,5 @@ function changeSlide(direction) {
 setInterval(function() {
     changeSlide(1);
 }, 6000);
+
+

@@ -191,9 +191,13 @@ nav {
 }
 
 .featured-container {
-    max-width: 990px;
+    max-width: 1150px;
     margin: 0 auto;
+    align-items: center;
+    justify-items: center;
+    justify-content: center; 
 }
+
 
 
 /* SECTION HEADING */
@@ -201,9 +205,10 @@ nav {
 .featured-title {
     font-size: 42px;
     font-weight: 900;
-    color: #111820;
+    color: #000000;
     margin-bottom: 42px;
     text-transform: uppercase;
+   
 }
 
 
@@ -213,6 +218,7 @@ nav {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 26px;
+
 }
 
 
@@ -383,13 +389,16 @@ nav {
 .menu-container {
     max-width: 990px;
     margin: auto;
+    align-items: center;
+    justify-content: center;
+    justify-items: center;
 }
 
 .menu-container h1 {
     font-size: 42px;
-    font-weight: 900;
+    font-weight: bolder;
     margin-bottom: 42px;
-    color: #111820;
+    color: #000000;
 }
 
 .menu-categories {
@@ -402,7 +411,6 @@ nav {
 .category-card {
     width: 100%;
     height: 350px;
-        /* aspect-ratio: 0.9; */
     background-color: #d9b041;
     position: relative;
     display: block;
@@ -570,7 +578,8 @@ nav {
     }
 
     .featured-title {
-        font-size: 40px;
+        font-size: 35px;
+        font-weight: bolder;
         margin-bottom: 28px;
     }
 
