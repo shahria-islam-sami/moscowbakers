@@ -91,7 +91,7 @@ nav {
     left: 0;
 
     min-width: 200px;
-    background-color: #eabe2d;
+    background-color: #ccb344;
 
     list-style: none;
     margin: 0;
@@ -473,6 +473,180 @@ nav {
     transition: transform 0.4s ease;
 }
 
+
+
+
+/* Footer */
+.site-footer {
+    width: 100%;
+    background-color: #ccb344;
+    /* margin-top: 50px; */
+    padding: 25px 20px 50px;
+    border-top: 5px solid #eeeeee;
+    /* box-shadow: 0 -3px 8px rgba(0, 0, 0, 0.08); */
+}
+
+.footer-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Footer navigation */
+.footer-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 28px;
+    padding-bottom: 25px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #222222;
+    font-size: 12px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: #fefefe;
+}
+
+.footer-container hr {
+    border: none;
+    border-top: 1px solid #dad7d7;
+}
+
+/* Footer information */
+
+.footer-info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 20px;
+    padding: 15px 0;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-logo img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+    border-radius: 100%;
+    display: block;
+}
+
+
+.social-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.social-links a {
+    font-size: 26px;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+.social-links a:hover {
+    transform: scale(1.2);
+}
+
+.social-links .fa-facebook-f {
+    color: #1877F2;
+}
+
+.social-links .fa-instagram {
+    color: #E4405F;
+}
+
+.social-links .fa-youtube {
+    color: #FF0000;
+}
+
+.developer {
+    font-size: 13px;
+    color: #555555;
+}
+
+.developer strong {
+    color: #222222;
+}
+
+
+.copyright {
+    text-align: center;
+    font-size: 12px;
+    color: #666666;
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #eeeeee;
+/* margin-bottom: 20px; */
+}
+
+
+/* Disclaimer */
+.footer-disclaimer {
+    text-align: center;
+    margin-top: 35px;
+    font-size: 12px;
+    line-height: 1.6;
+    color: #2d2c2c;
+}
+
+
+
+
+
+
+
+ 
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .featured-title {
+        font-size: 34px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .featured-section {
+        padding: 60px 18px;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-title {
+        font-size: 35px;
+        font-weight: bolder;
+        margin-bottom: 28px;
+    }
+
+    .product-image {
+        height: auto;
+    }
+
+}
+
+
+
 /* TABLET RESPONSIVE */
 
 @media (max-width: 900px) {
@@ -488,7 +662,7 @@ nav {
 
 /* MOBILE RESPONSIVE FIX */
 
-@media screen and (max-width: 600px) {
+@media screen and (max-width: 480px) {
 
     .menu-section {
         width: 100%;
@@ -502,9 +676,9 @@ nav {
 
     .menu-categories {
         display: grid;
-        grid-template-columns: 1fr;
+        grid-template-columns: 2fr;
         gap: 25px;
-        height: auto;
+        height: 250px;
     }
 
     .category-card {
@@ -552,39 +726,42 @@ nav {
 }
 
 
- 
-/* RESPONSIVE DESIGN */
 
-@media (max-width: 900px) {
 
-    .product-grid {
-        grid-template-columns: repeat(2, 1fr);
+
+/* Responsive footer */
+@media (max-width: 768px) {
+    .footer-links {
+        justify-content: center;
+        gap: 18px;
     }
 
-    .featured-title {
-        font-size: 34px;
+    .footer-info {
+        flex-direction: column;
+        text-align: center;
+        gap: 18px;
     }
 
+    .social-links {
+        justify-content: center;
+    }
+
+    .footer-disclaimer {
+        margin-top: 25px;
+    }
 }
 
-@media (max-width: 600px) {
-
-    .featured-section {
-        padding: 60px 18px;
+@media (max-width: 480px) {
+    .footer-links {
+        flex-direction: column;
+        gap: 15px;
     }
 
-    .product-grid {
-        grid-template-columns: 1fr;
+    .footer-disclaimer {
+        font-size: 11px;
     }
-
-    .featured-title {
-        font-size: 35px;
-        font-weight: bolder;
-        margin-bottom: 28px;
+    .copyright{
+        margin-bottom: 10px;
     }
-
-    .product-image {
-        height: auto;
-    }
-
 }
+
