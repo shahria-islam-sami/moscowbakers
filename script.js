@@ -1,10 +1,3 @@
-const menuToggle = document.getElementById("menuToggle");
-  const menuBar = document.getElementById("menuBar");
-
-  menuToggle.addEventListener("click", () => {
-    menuBar.classList.toggle("active");
-  });
-
 
 let slides = document.querySelectorAll(".slide");
 
