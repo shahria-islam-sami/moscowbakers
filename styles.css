@@ -611,7 +611,12 @@ nav {
 
  
 /* RESPONSIVE DESIGN */
+/* =========================
+   RESPONSIVE NAVBAR
+========================= */
+
 @media (max-width: 768px) {
+
     .nav-bar {
         padding: 6px 10px;
     }
@@ -622,26 +627,33 @@ nav {
     }
 
     .menu-bar {
-        gap: 10px;
+        column-gap: 18px;
+        row-gap: 10px;
     }
 
-    .menu-bar a {
-        font-size: 14px;
+    .menu-bar > a,
+    .menu-bar > .dropdown > a {
+        font-size: 16px;
     }
 }
 
-/* Very small screens (increased from 9.5px to 12px) */
 @media (max-width: 420px) {
+
     .logo img {
         width: 40px;
         height: 40px;
     }
 
     .menu-bar {
-        gap: 7px;
+        column-gap: 14px;
+        row-gap: 18px;
+        justify-content: flex-start;
+        align-items: flex-start;
     }
+    
 
-    .menu-bar a {
+    .menu-bar > a,
+    .menu-bar > .dropdown > a {
         font-size: 12px;
     }
 }
