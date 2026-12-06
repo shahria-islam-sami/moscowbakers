@@ -626,35 +626,63 @@ nav {
         height: 50px;
     }
 
-    .menu-bar {
-        column-gap: 18px;
-        row-gap: 10px;
+     .menu-bar {
+        flex: 1;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        align-items: center;
+        column-gap: 14px;
+        row-gap: 12px;
+        text-align: left;
+         font-size: 65px;
+        font-weight: bolder;
     }
 
     .menu-bar > a,
     .menu-bar > .dropdown > a {
-        font-size: 16px;
+        font-size: 14px;
     }
+   
 }
 
 @media (max-width: 420px) {
 
+    .nav-bar {
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 12px;
+        padding: 10px;
+    }
+
     .logo img {
-        width: 40px;
-        height: 40px;
+        width: 45px;
+        height: 45px;
     }
 
     .menu-bar {
+        flex: 1;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        align-items: center;
         column-gap: 14px;
-        row-gap: 18px;
-        justify-content: flex-start;
-        align-items: flex-start;
+        row-gap: 12px;
+        text-align: left;
+         font-size: 15px;
+        font-weight: bolder;
+        margin: 0;
     }
-    
 
     .menu-bar > a,
     .menu-bar > .dropdown > a {
-        font-size: 12px;
+        font-size: 13px;
+        font-weight: bold;
+        line-height: 1.4;
+        margin: 0;
+        padding: 2px 0;
+        text-align: left;
     }
 }
 
