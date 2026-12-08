@@ -638,11 +638,13 @@ nav {
     }
 
     .nav-bar .logo img {
-        width: 65px;
-        height: 65px;
+        width: 80px;
+        height: 68px;
         border-radius: 100%;
         object-fit: cover;
         display: block;
+        margin: 0;
+        padding: 0;
     }
 
 
