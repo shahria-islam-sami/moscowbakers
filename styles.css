@@ -613,7 +613,7 @@ nav {
 /* RESPONSIVE DESIGN */
 
 /* Mobile navbar - centered logo and inline categories */
-@media (max-width: 420px) {
+@media (max-width: 768px) {
 
     .nav-bar {
         display: flex;
