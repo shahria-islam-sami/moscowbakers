@@ -613,7 +613,7 @@ nav {
 /* RESPONSIVE DESIGN */
 
 /* Mobile navbar - centered logo and inline categories */
-@media (max-width: 768px) {
+@media (max-width: 420px) {
 
     .nav-bar {
         display: flex;
@@ -628,19 +628,23 @@ nav {
     }
 
     /* Logo centered at the top */
-    .nav-bar .logo {
+  .nav-bar .logo {
         display: flex;
         justify-content: center;
         align-items: center;
         width: 100%;
+        margin: 0;
+        padding: 0;
     }
 
     .nav-bar .logo img {
-        width: 45px;
-        height: 45px;
-        border-radius: 50%;
+        width: 65px;
+        height: 65px;
+        border-radius: 100%;
         object-fit: cover;
+        display: block;
     }
+
 
     /* All categories in one line */
     .nav-bar .menu-bar {
@@ -660,6 +664,7 @@ nav {
     .nav-bar .menu-bar::-webkit-scrollbar {
         display: none;
     }
+    
 
     .nav-bar .menu-bar > a,
     .nav-bar .menu-bar > .dropdown > a {
