@@ -9,33 +9,39 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 <body>
-      <header class="nav-bar">
-        <div class="logo">
+  <header class="nav-bar">
+
+    <div class="logo">
         <a href="index.html">
-            <img src="images/moscow logo.png"
-                 alt="Moscow Bakers">
+            <img src="images/moscow logo.png" alt="Moscow Bakers">
         </a>
     </div>
-        <nav class="menu-bar">
-            <!-- <a href="index.html" class="active">Home</a> -->
-             <!-- <li class="dropdown">
-            <a href="#">Menu ▾</a>
 
-            <ul class="dropdown-menu">
-                <li><a href="bakeryandsweets.html">Bakery & Sweets</a></li>
-                <li><a href="cravecorner.html">Crave Corner</a></li>
-                <li><a href="coffeeandcoolers.html">Coffee & Coolers</a></li>
-            </ul>
-        </li> -->
+    <button class="menu-toggle" id="menu-toggle"
+        aria-label="Open navigation"
+        aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
 
-        <a href="bakeryandsweets.html">Bakery & Sweets</a>   
+    <!-- Bottom category links -->
+    <nav class="menu-bar" id="menu-bar">
+        <a href="bakeryandsweets.html">Bakery & Sweets</a>
         <a href="coffeeandcoolers.html">Birthday Cake</a>
-      <a href="cravecorner.html">Crave Corner</a>
-      <a href="coffeeandcoolers.html">Coffee & Coolers</a>
+        <a href="cravecorner.html">Crave Corner</a>
+        <a href="coffeeandcoolers.html">Coffee & Coolers</a>
+    </nav>
 
-        <!-- <a href="" class="active, cart"> Cart</a> -->
-        </nav>
-    </header>
+    <!-- Hamburger dropdown -->
+    <div class="mobile-dropdown" id="mobile-dropdown">
+        <a href="bakeryandsweets.html">Bakery & Sweets</a>
+        <a href="coffeeandcoolers.html">Birthday Cake</a>
+        <a href="cravecorner.html">Crave Corner</a>
+        <a href="coffeeandcoolers.html">Coffee & Coolers</a>
+    </div>
+
+</header>
 
 
 

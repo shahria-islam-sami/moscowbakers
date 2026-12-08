@@ -129,6 +129,40 @@ nav {
 }
 
 
+
+
+/* Hamburger button - hidden on desktop */
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 27px;
+    height: 3px;
+    background-color: #000000;
+    margin: 5px 0;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 .slider {
     width: 100%;
     height: 100%;
@@ -612,78 +646,170 @@ nav {
  
 /* RESPONSIVE DESIGN */
 
-/* Mobile navbar - centered logo and inline categories */
 @media (max-width: 768px) {
 
     .nav-bar {
-        display: flex;
-        flex-direction: column;
+        display: grid;
+        grid-template-columns: 1fr auto;
+        grid-template-rows: auto auto;
         align-items: center;
-        justify-content: center;
-        /* gap: 8px; */
+        /* gap: 5px; */
+        /* padding: 8px 12px; */
+        background-color: #E7BD38;
+        position: relative;
         width: 100%;
-        /* padding: 10px; */
-        background-color: #e1ba3a;
         box-sizing: border-box;
     }
 
-    /* Logo centered at the top */
-  .nav-bar .logo {
+    /* Logo - top left */
+    .nav-bar .logo {
+        grid-column: 1;
+        grid-row: 1;
         display: flex;
-        justify-content: center;
+        justify-content: flex-start;
         align-items: center;
-        width: 100%;
-        margin: 0;
-        padding: 0;
+        width: auto;
     }
 
     .nav-bar .logo img {
         width: 80px;
-        height: 68px;
-        border-radius: 100%;
+        height: 70px;
+        border-radius: 50%;
         object-fit: cover;
-        display: block;
-        margin: 0;
-        padding: 0;
     }
 
+    /* Hamburger - top right */
+    .menu-toggle {
+        grid-column: 2;
+        grid-row: 1;
+        display: block;
+        background: none;
+        border: none;
+        padding: 5px;
+        cursor: pointer;
+    }
 
-    /* All categories in one line */
+    .menu-toggle span {
+        display: block;
+        width: 25px;
+        height: 3px;
+        background: black;
+        margin: 5px 0;
+        border-radius: 3px;
+    }
+
+    /* Categories - bottom row */
     .nav-bar .menu-bar {
+        grid-column: 1 / -1;
+        grid-row: 2;
         display: flex;
         flex-direction: row;
         flex-wrap: nowrap;
         justify-content: center;
         align-items: center;
-        gap: 13px;
+        gap: 12px;
         width: 100%;
         padding: 5px 0;
-        white-space: nowrap;
+        margin: 0;
         overflow-x: auto;
+        white-space: nowrap;
         scrollbar-width: none;
     }
 
     .nav-bar .menu-bar::-webkit-scrollbar {
         display: none;
     }
-    
 
-    .nav-bar .menu-bar > a,
-    .nav-bar .menu-bar > .dropdown > a {
-        flex: 0 0 auto;
+    .nav-bar .menu-bar a {
+        flex-shrink: 0;
         font-size: 11px;
         font-weight: bold;
-        color: #000000;
+        color: black;
         margin: 0;
         padding: 3px 0;
         white-space: nowrap;
     }
 
-    .nav-bar .menu-bar > a:hover,
-    .nav-bar .menu-bar > .dropdown > a:hover {
-        color: #ffffff;
+    .nav-bar .menu-bar a:hover {
+        color: white;
+    }
+
+    /* Additional dropdown opened by hamburger */
+    .nav-bar .menu-bar.menu-open {
+        flex-wrap: wrap;
+        justify-content: center;
+        white-space: normal;
+        overflow: visible;
+        padding: 12px 0;
     }
 }
+
+
+@media (max-width: 768px) {
+
+    .nav-bar {
+        position: relative;
+    }
+
+    /* Hamburger button */
+    .menu-toggle {
+        display: block;
+        grid-column: 2;
+        grid-row: 1;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        padding: 5px;
+        z-index: 1002;
+    }
+
+    .menu-toggle span {
+        display: block;
+        width: 26px;
+        height: 3px;
+        background: #000;
+        margin: 5px 0;
+        border-radius: 3px;
+    }
+
+    /* Dropdown panel - hidden initially */
+    .mobile-dropdown {
+        display: none;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 200px;
+        background-color: #C9A227;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+        z-index: 1001;
+        padding: 8px 0;
+    }
+
+    /* Show dropdown when clicked */
+    .mobile-dropdown.show {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .mobile-dropdown a {
+        color: #000000;
+        background-color: #C9A227;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: bold;
+        padding: 12px 15px;
+        display: block;
+        transition: color 0.3s ease;
+    }
+
+    .mobile-dropdown a:hover {
+        color: #ffffff;
+        background-color: #4B1F16;
+    }
+
+}
+
+
 
 
 @media (max-width: 600px) {

@@ -1,4 +1,24 @@
 
+const mobileMenuToggle = document.getElementById("menu-toggle");
+const mobileDropdown = document.getElementById("mobile-dropdown");
+
+mobileMenuToggle.addEventListener("click", function () {
+
+    const isOpen = mobileDropdown.classList.toggle("show");
+
+    mobileMenuToggle.setAttribute("aria-expanded", isOpen);
+
+    mobileMenuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation" : "Open navigation"
+    );
+
+});
+
+
+
+
+
 let slides = document.querySelectorAll(".slide");
 
 let currentSlide = 0;
@@ -37,5 +57,6 @@ function changeSlide(direction) {
 setInterval(function() {
     changeSlide(1);
 }, 6000);
+
 
 
