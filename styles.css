@@ -192,6 +192,7 @@ nav {
 
 
 /* FEATURED PRODUCTS SECTION */
+/* FEATURED PRODUCTS SECTION */
 
 .featured-section {
     width: 100%;
@@ -217,7 +218,7 @@ nav {
     color: #000000;
     margin-bottom: 42px;
     text-transform: uppercase;
-   
+
 }
 
 
@@ -385,7 +386,6 @@ nav {
 .add-cart:hover {
     background-color: #fc1741;
 }
-
 
 
 
