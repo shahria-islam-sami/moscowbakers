@@ -726,7 +726,7 @@ nav {
 }
 
 
-@media (max-width: 768px) {
+@media (max-width: 428px) {
 
     .nav-bar {
         position: relative;
